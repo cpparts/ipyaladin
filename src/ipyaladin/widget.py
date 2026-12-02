@@ -598,6 +598,10 @@ class Aladin(anywidget.AnyWidget):
 
         self._target = f"{lon} {lat}"
 
+    def toggle_full_screen(self) -> None:
+        """Toggle the Aladin Lite full screen display."""
+        self._send_or_queue({"event_name": "toggle_full_screen"})
+
     def add_markers(
         self, markers: Marker | list[Marker], **catalog_options: any
     ) -> None:

@@ -221,4 +221,8 @@ export default class MessageHandler {
     );
     URL.revokeObjectURL(url);
   }
+
+  handleToggleFullScreen() {
+    this.aladin.toggleFullscreen();
+  }
 }
